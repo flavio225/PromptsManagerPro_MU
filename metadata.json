@@ -1,0 +1,5 @@
+{
+  "name": "Prompts Manager Pro_MutiUser",
+  "description": "Une application élégante et responsive pour stocker, organiser et tester vos prompts pour divers LLMs. Inclut la prise en charge des variables dynamiques, des catégories et une fonction de copie rapide.",
+  "requestFramePermissions": []
+}
